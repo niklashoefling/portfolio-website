@@ -24,6 +24,17 @@ export const cvData: CvItem[] = [
       'Part of the SAP STAR program, combining academic studies with practical engineering rotations across different global departments.',
   },
   {
+    id: 'sap-abap-field-extensibility',
+    type: 'Rotation',
+    status: 'active',
+    title: 'ABAP Business Application Foundation - Field Extensibility',
+    organization: 'SAP',
+    duration: 'Aug 2026 - Nov 2026',
+    description: 
+      'Developing a concept for field control of Predefined Custom Fields in ABAP Steampunk that fits in to the current framework and is easily adaptable by Key-Users.',
+    parentId: 'sap-star',
+  },
+  {
     id: 'sap-s4hana-rotation',
     type: 'Rotation',
     status: 'done',
