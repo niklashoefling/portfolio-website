@@ -26,7 +26,7 @@ export const cvData: CvItem[] = [
   {
     id: 'sap-abap-field-extensibility',
     type: 'Rotation',
-    status: 'active',
+    status: 'done',
     title: 'ABAP Business Application Foundation - Field Extensibility',
     organization: 'SAP',
     duration: 'Aug 2026 - Nov 2026',
